@@ -1,0 +1,134 @@
+body {
+  background-color: rgb(28, 25, 36);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-family: "Jersey 15";
+    font-weight: 400;
+    font-size: 70px;
+    font-style: normal;   
+}
+
+h2 {
+  margin-top: 100px;
+  color: white;
+  text-align: center;
+  font-family: "Jersey 15";
+  font-weight: 400;
+  font-size: 50px;
+  font-style: normal;
+}
+
+p {
+    color: white;
+    font-family: "Jersey 15";
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;     
+}
+
+strong {
+  color:#a361c9
+}
+
+.presentation {
+  text-align: center;
+  line-height: 1.6;
+  margin: 30px;
+  margin-right: 430px;
+  margin-left: 430px;
+}
+
+/* Left text */
+.text_on_the_left {
+  flex-basis: 100%;
+  margin-left: 150px;
+  margin-top: 30px;
+  font-size: 30px
+}
+
+.title_on_the_left {
+  flex-basis: 100%;
+  font-size: 40px;
+  margin-left: 50px; 
+}
+
+/* Right text */
+.text_on_the_left {
+  flex-basis: 100%;
+  margin-left: 150px;
+  margin-top: 30px;
+  font-size: 30px
+}
+
+.title_on_the_right {
+  flex-basis: 100%;
+  font-size: 40px;
+  margin-right: 50px; 
+  margin-left: 50px;
+  text-align: right;
+}
+
+
+.btn-link {
+  font-size: 30px;
+  font-family: "Jersey 15";
+  display: inline-block;        /* Para que se comporte como botón */
+  background-color: #7323a1;
+  color: white;
+  text-decoration: none;        /* Quita el subrayado */
+  padding: 10px 90px;
+  border-radius: 2px;
+  margin-right: 20px;
+  transition: background-color 0.3s ease;
+  position: relative;
+}
+
+.btn-link:hover {
+  background-color: #a361c9; /* cambia al pasar el ratón */
+  box-shadow: 0 5px 15px rgba(86, 6, 122, 0.2);
+  transform: translateY(-5px) scale(1.05)
+}
+
+.btn-wrapper {
+  position: relative; /* Para que la posicion sea relativa al botón */
+  display: flex;
+  padding: 20px;
+}
+
+.ribbon {
+  position: absolute; /* Posición sobre el contenedor */
+  top: 50%;
+  bottom: 50%;
+  left: 0;
+  width: 100%;
+  height: 56px;
+  background-color:rgba(128, 8, 226, 0.507);
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.games-link {
+  font-size: 35px;
+  font-family: "Jersey 15";
+  color:#a361c9;
+  text-decoration: none;        /* Quita el subrayado */
+  margin-left: 5%;
+}
+
+/* imagenes */
+
+.imagen_lado_derecho {
+  display: flex; /* coloca el texto al lado */
+  justify-content: left;
+  align-items: left;
+}
+
+.ws_doubt {
+  justify-content: right;
+  align-items: right;
+  margin-top: 10%;
+  margin-right: 5%;
+}
